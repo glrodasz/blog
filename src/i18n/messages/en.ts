@@ -75,6 +75,7 @@ export const messages = {
     submitting: "Subscribing...",
     thanks: "Thanks for subscribing!",
     error: "Something went wrong. Please try again.",
+    rateLimited: "Too many attempts. Wait a few minutes and try again.",
   },
   author: {
     name: "Guillermo Rodas",

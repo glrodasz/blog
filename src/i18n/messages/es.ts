@@ -76,6 +76,7 @@ export const messages = {
     submitting: "Enviando...",
     thanks: "¡Gracias por suscribirte!",
     error: "Algo salió mal. Inténtalo de nuevo.",
+    rateLimited: "Demasiados intentos. Espera unos minutos y vuelve a probar.",
   },
   author: {
     name: "Guillermo Rodas",
