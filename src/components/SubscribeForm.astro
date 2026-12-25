@@ -16,6 +16,7 @@ const messages = getMessages(locale);
   data-submitting-label={messages.subscribe.submitting}
   data-thanks={messages.subscribe.thanks}
   data-error={messages.subscribe.error}
+  data-rate-limited={messages.subscribe.rateLimited}
   data-locale={locale}
 >
   <label class="sr-only" for="subscribe-email">
@@ -28,6 +29,14 @@ const messages = getMessages(locale);
     placeholder={messages.subscribe.placeholder}
     autocomplete="email"
     required
+  />
+  <input
+    class="subscribe-form__website"
+    type="text"
+    name="website"
+    tabindex="-1"
+    autocomplete="off"
+    aria-hidden="true"
   />
   <button type="submit" class="btn btn-lg btn-primary"
     >{messages.subscribe.submit}</button
@@ -65,6 +74,10 @@ const messages = getMessages(locale);
 
   .subscribe-form input::placeholder {
     color: var(--color-black-pearl-400);
+  }
+
+  .subscribe-form .subscribe-form__website {
+    display: none;
   }
 
   .subscribe-form button {
@@ -135,9 +148,18 @@ const messages = getMessages(locale);
         headers: { "content-type": "application/json" },
         body: JSON.stringify({
           email: state.input.value.trim(),
+          website: new FormData(state.form).get("website"),
           locale: state.form.dataset.locale ?? "en",
         }),
       });
+      if (response.status === 429) {
+        setSubmitting(state, false);
+        showError(
+          state,
+          state.form.dataset.rateLimited ?? "Too many attempts. Try later.",
+        );
+        return;
+      }
       if (!response.ok) throw new Error(`Request failed: ${response.status}`);
       showSuccess(state.form);
     } catch (error) {

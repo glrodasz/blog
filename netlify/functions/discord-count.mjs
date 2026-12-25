@@ -32,7 +32,11 @@ export default async () => {
   return json(
     200,
     { count, onlineCount },
-    { "Cache-Control": "public, max-age=7200, stale-while-revalidate=3600" },
+    {
+      "Cache-Control": "public, max-age=7200, stale-while-revalidate=3600",
+      "Netlify-CDN-Cache-Control":
+        "public, durable, max-age=7200, stale-while-revalidate=3600",
+    },
   );
 };
 

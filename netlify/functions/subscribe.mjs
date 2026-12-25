@@ -46,6 +46,11 @@ export default async (req) => {
     return json(400, { error: "invalid_json" });
   }
 
+  // Honeypot: people never see this field. Report success so bots don't adapt.
+  if (payload?.website) {
+    return json(200, { ok: true });
+  }
+
   const email = typeof payload?.email === "string" ? payload.email.trim() : "";
   if (!email || !EMAIL_PATTERN.test(email)) {
     return json(400, { error: "invalid_email" });
@@ -89,4 +94,9 @@ export default async (req) => {
 
 export const config = {
   path: "/api/subscribe",
+  rateLimit: {
+    windowLimit: 5,
+    windowSize: 180,
+    aggregateBy: ["ip", "domain"],
+  },
 };
