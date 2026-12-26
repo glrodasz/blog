@@ -64,5 +64,5 @@ La verdad es que no existe una respuesta universal. La programación no es para 
 
 Así que, si disfrutas pensar en soluciones y crees que puedes construir ese hábito incluso cuando las cosas se ponen difíciles, dale una oportunidad. En el peor de los casos habrás aprendido una forma nueva de pensar, y eso nadie te lo quita.
 
-[^1]: Puedes acceder a mi Bootcamp gratuito en https://glrz.me/bootcamp, pero también existen organizaciones como [freeCodeCamp](https://www.freecodecamp.org/espanol/) que ofrecen cursos y bootcamps sin costo alguno.
+[^1]: Puedes acceder a mi Bootcamp gratuito en https://germo.me/bootcamp, pero también existen organizaciones como [freeCodeCamp](https://www.freecodecamp.org/espanol/) que ofrecen cursos y bootcamps sin costo alguno.
 [^2]: Fail Fast (Business) - https://en.wikipedia.org/wiki/Fail_fast_(business)
