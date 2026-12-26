@@ -144,7 +144,7 @@ Este tipo de diagrama se usa más comúnmente para mostrar la comunicación entr
 > 🔁 Se lee de izquierda a derecha (quién participa) y de arriba a abajo (en qué orden suceden las cosas). Las flechas indican mensajes entre participantes, como cuando un cocinero pone algo a calentar, espera, y mientras tanto hace otra cosa.
 
 ![Diagrama de secuencia con cuatro participantes: Cocinero, Olla, Tabla y Sartén. Las flechas van en orden: cocinar arroz (15 minutos), cortar zanahorias, transferir rodajas y saltear zanahorias (5 minutos). Una nota indica que las zanahorias quedan listas antes que el arroz; luego, reposar arroz (5 minutos) y servir arroz con zanahorias.](/images/posts/es/disenando-un-algoritmo/diagrama-de-secuencias.png)
-[🔗 Mira el diagrama en swimlanes.io](https://glrz.me/diagrama-secuencias)
+[🔗 Mira el diagrama en swimlanes.io](https://germo.me/diagrama-secuencias)
 
 Más adelante veremos ejemplos concretos del mundo de la programación, como el flujo **cliente-servidor**. Pero, por ahora, usamos este recurso para representar mejor lo que ocurre en nuestra receta, y así visualizar de forma clara lo que significa ejecutar tareas en paralelo.
 

@@ -144,7 +144,7 @@ This type of diagram is more commonly used to show communication between differe
 > 🔁 It's read from left to right (who participates) and from top to bottom (in what order things happen). The arrows indicate messages between participants, like when a cook puts something to heat, waits, and meanwhile does something else.
 
 ![Sequence diagram with four participants: Cook, Pot, Cutting board and Pan. The arrows go in order: cook rice (15 minutes), cut carrots, transfer slices and sauté carrots (5 minutes). A note says the carrots are ready before the rice; then, let the rice rest (5 minutes) and serve rice with carrots.](/images/posts/es/disenando-un-algoritmo/diagrama-de-secuencias.png)
-[🔗 See the diagram at swimlanes.io](https://glrz.me/diagrama-secuencias)
+[🔗 See the diagram at swimlanes.io](https://germo.me/diagrama-secuencias)
 
 Later we'll see concrete examples from the programming world, like the **client-server** flow. But, for now, we use this resource to better represent what happens in our recipe, and thus visualize clearly what it means to execute tasks in parallel.
 

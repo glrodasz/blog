@@ -64,5 +64,5 @@ The truth is that there's no universal answer. Programming is not for everyone, 
 
 So, if you enjoy thinking about solutions and believe you can build that habit even when things get difficult, give it a chance. Worst case, you'll have learned a new way of thinking, and nobody can take that away from you.
 
-[^1]: You can access my free Bootcamp at https://glrz.me/bootcamp, but there are also organizations like [freeCodeCamp](https://www.freecodecamp.org/espanol/) that offer courses and bootcamps at no cost.
+[^1]: You can access my free Bootcamp at https://germo.me/bootcamp, but there are also organizations like [freeCodeCamp](https://www.freecodecamp.org/espanol/) that offer courses and bootcamps at no cost.
 [^2]: Fail Fast (Business) - https://en.wikipedia.org/wiki/Fail_fast_(business)
